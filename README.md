@@ -80,14 +80,22 @@ A business data collection tool designed to streamline lead generation.
 
 <p align="center">
   <a href="https://github.com/Ahmerkhan12">
-    <img src="https://ghchart.rshah.org/26a641/Ahmerkhan12" alt="Ahmer Khan's GitHub contribution calendar" width="100%" />
+    <img
+      src="./assets/contribution-calendar.svg"
+      alt="GitHub Contribution Calendar"
+      width="100%"
+    />
   </a>
 </p>
 
 ## 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Ahmerkhan12&theme=tokyonight&hide_border=true" alt="Total contributions, current streak and longest streak" />
+  <img
+    src="./assets/contribution-streak.svg"
+    alt="GitHub Contribution Streak"
+    width="70%"
+  />
 </p>
 
 ## 📊 GitHub Stats
