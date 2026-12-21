@@ -1,43 +1,163 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="650" height="190"
-     viewBox="0 0 650 190">
+     width="650"
+     height="220"
+     viewBox="0 0 650 220">
 
-    <rect width="650" height="190"
-          rx="12" fill="#1a1b26"/>
+    <!-- Background -->
+    <rect
+        width="650"
+        height="220"
+        rx="10"
+        fill="#1a1b26"
+    />
 
-    <g font-family="Arial" text-anchor="middle">
+    <!-- Column Separators -->
+    <line
+        x1="216"
+        y1="35"
+        x2="216"
+        y2="185"
+        stroke="#a9b1d6"
+        stroke-opacity="0.6"
+        stroke-width="1"
+    />
 
-        <text x="110" y="85"
-              font-size="36" font-weight="bold"
-              fill="#7aa2f7">2,925</text>
+    <line
+        x1="433"
+        y1="35"
+        x2="433"
+        y2="185"
+        stroke="#a9b1d6"
+        stroke-opacity="0.6"
+        stroke-width="1"
+    />
 
-        <text x="110" y="115"
-              font-size="14" fill="#c0caf5">
+    <g font-family="Verdana, Arial, sans-serif"
+       text-anchor="middle">
+
+        <!-- Total Contributions -->
+        <text
+            x="108"
+            y="97"
+            font-size="32"
+            font-weight="bold"
+            fill="#7aa2f7">
+            2,925
+        </text>
+
+        <text
+            x="108"
+            y="134"
+            font-size="14"
+            fill="#7aa2f7">
             Total Contributions
         </text>
 
-        <circle cx="325" cy="80" r="49"
-                fill="none" stroke="#7aa2f7"
-                stroke-width="5"/>
+        <text
+            x="108"
+            y="164"
+            font-size="10.5"
+            fill="#38bdae">
+            Jun 21, 2023 - Present
+        </text>
 
-        <text x="325" y="92"
-              font-size="36" font-weight="bold"
-              fill="#bb9af7">36</text>
+        <!-- Current Streak Circle -->
+        <circle
+            cx="325"
+            cy="85"
+            r="46"
+            fill="none"
+            stroke="#7aa2f7"
+            stroke-width="5"
+        />
 
-        <text x="325" y="151"
-              font-size="15" fill="#bb9af7">
+        <!-- Flame Background -->
+        <circle
+            cx="325"
+            cy="36"
+            r="17"
+            fill="#1a1b26"
+        />
+
+        <!-- Flame Icon -->
+        <g transform="translate(313, 21)">
+
+            <path
+                d="M12 0
+                   C14 8 24 11 24 20
+                   C24 27 19 31 12 31
+                   C5 31 0 26 0 20
+                   C0 12 6 10 6 5
+                   C9 7 10 11 10 14
+                   C15 10 14 5 12 0 Z"
+                fill="#7aa2f7"
+            />
+
+            <path
+                d="M12 16
+                   C13 20 17 21 17 25
+                   C17 28 15 30 12 30
+                   C9 30 7 28 7 25
+                   C7 21 11 19 12 16 Z"
+                fill="#1a1b26"
+            />
+
+        </g>
+
+        <!-- Current Streak Number -->
+        <text
+            x="325"
+            y="97"
+            font-size="32"
+            font-weight="bold"
+            fill="#bb9af7">
+            36
+        </text>
+
+        <text
+            x="325"
+            y="155"
+            font-size="14"
+            font-weight="bold"
+            fill="#bb9af7">
             Current Streak
         </text>
 
-        <text x="540" y="85"
-              font-size="36" font-weight="bold"
-              fill="#7aa2f7">36</text>
+        <text
+            x="325"
+            y="180"
+            font-size="11"
+            fill="#38bdae">
+            Nov 16 - Dec 21
+        </text>
 
-        <text x="540" y="115"
-              font-size="14" fill="#c0caf5">
+        <!-- Longest Streak -->
+        <text
+            x="542"
+            y="97"
+            font-size="32"
+            font-weight="bold"
+            fill="#7aa2f7">
+            36
+        </text>
+
+        <text
+            x="542"
+            y="134"
+            font-size="14"
+            fill="#7aa2f7">
             Longest Streak
         </text>
 
+        <text
+            x="542"
+            y="164"
+            font-size="11"
+            fill="#38bdae">
+            Nov 16 - Dec 21
+        </text>
+
     </g>
+
 </svg>
