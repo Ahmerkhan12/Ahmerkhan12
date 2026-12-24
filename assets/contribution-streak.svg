@@ -43,7 +43,7 @@
             font-size="32"
             font-weight="bold"
             fill="#7aa2f7">
-            2,950
+            2,953
         </text>
 
         <text
@@ -112,7 +112,7 @@
             font-size="32"
             font-weight="bold"
             fill="#bb9af7">
-            38
+            39
         </text>
 
         <text
@@ -129,7 +129,7 @@
             y="180"
             font-size="11"
             fill="#38bdae">
-            Nov 16 - Dec 23
+            Nov 16 - Dec 24
         </text>
 
         <!-- Longest Streak -->
@@ -139,7 +139,7 @@
             font-size="32"
             font-weight="bold"
             fill="#7aa2f7">
-            38
+            39
         </text>
 
         <text
@@ -155,7 +155,7 @@
             y="164"
             font-size="11"
             fill="#38bdae">
-            Nov 16 - Dec 23
+            Nov 16 - Dec 24
         </text>
 
     </g>
