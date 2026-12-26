@@ -112,7 +112,7 @@
             font-size="32"
             font-weight="bold"
             fill="#bb9af7">
-            39
+            0
         </text>
 
         <text
@@ -129,7 +129,7 @@
             y="180"
             font-size="11"
             fill="#38bdae">
-            Nov 16 - Dec 24
+            No active streak
         </text>
 
         <!-- Longest Streak -->
