@@ -21,12 +21,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
-      - name: Generate contribution cards
+      - name: Generate contribution calendar and streak
         env:
           STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
         run: python3 scripts/generate_stats.py
 
-      - name: Commit and push updated cards
+      - name: Commit contribution cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -34,9 +34,37 @@ jobs:
           git add assets/contribution-calendar.svg
           git add assets/contribution-streak.svg
 
+          if ! git diff --cached --quiet; then
+            git commit -m "Update contribution statistics"
+            git push
+          fi
+
+      - name: Generate GitHub Stats
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: "username=Ahmerkhan12&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&number_format=long"
+          path: assets/github-stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate Most Used Languages
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: "username=Ahmerkhan12&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"
+          path: assets/top-languages.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Commit GitHub Stats and Languages
+        run: |
+          git add assets/github-stats.svg
+          git add assets/top-languages.svg
+
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
-            git commit -m "Update contribution statistics"
+            git commit -m "Update GitHub stats and languages"
             git push
           fi
