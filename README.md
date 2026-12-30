@@ -101,17 +101,23 @@ A business data collection tool designed to streamline lead generation.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ahmerkhan12&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&number_format=long" alt="Ahmer Khan's GitHub statistics" />
+  <img
+    src="./assets/github-stats.svg"
+    alt="Ahmer Khan's GitHub statistics"
+  />
 </p>
 
 ## 💻 Most Used Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmerkhan12&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages in public repositories" />
+  <img
+    src="./assets/top-languages.svg"
+    alt="Most used languages in public repositories"
+  />
 </p>
 
 <p align="center">
-  <sub>Cards update periodically. Contributions and commits measure different activity; private repository data may not be included. Language statistics reflect repository code, rather than proficiency.</sub>
+  <sub>Cards update automatically every hour. Contributions and commits measure different activity; private repository data may not be included. Language statistics reflect repository code, rather than proficiency.</sub>
 </p>
 
 ---
